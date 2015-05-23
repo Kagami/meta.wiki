@@ -19,11 +19,12 @@ Things & projects worth working on.
     * [Web Cryptography API](http://www.w3.org/TR/WebCryptoAPI/)
     * [Babel](https://babeljs.io/) to use ES6+ right now
     * [React](https://github.com/facebook/react)
-    * [webpack](https://github.com/webpack/webpack)
+    * [webpack](https://github.com/webpack/webpack), isomorphic code (similar to browserify)
     * [asm.js](http://asmjs.org/)
     * [Monomorphic code](http://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html), [performance tips](http://www.html5rocks.com/en/tutorials/speed/v8/)
  * Rust
     * [gfx_text](https://github.com/PistonDevelopers/gfx_text)
+    * Prefer to write new tools in Rust if it fits
  * Other
     * [Language choice](../Language-choice)
     * [Deep learning framework for LuaJIT](http://torch.ch/)
