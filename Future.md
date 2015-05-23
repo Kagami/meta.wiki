@@ -13,6 +13,15 @@ Things & projects worth working on.
  * Plausible deniability
 * Programming languages
  * ECMAScript 6, 7, 8 and beyond
+    * [Talk by Brendan Eich on future of JS](https://www.youtube.com/watch?v=PlmsweSNhTw)
+    * Promises in ES6
+    * Generators, int64 and optional types in ES7
+    * [Web Cryptography API](http://www.w3.org/TR/WebCryptoAPI/)
+    * [Babel](https://babeljs.io/) to use ES6+ right now
+    * [React](https://github.com/facebook/react)
+    * [webpack](https://github.com/webpack/webpack)
+    * [asm.js](http://asmjs.org/)
+    * [Monomorphic code](http://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html), [performance tips](http://www.html5rocks.com/en/tutorials/speed/v8/)
  * Rust
  * Other
 * Networking & communication
