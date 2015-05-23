@@ -19,4 +19,9 @@ Things & projects worth working on.
  * IOT
 * Other
  * Video encoding
+    * [webm.py](https://github.com/Kagami/webm.py)
+    * [vpxview](https://github.com/Kagami/vpxview)
+    * [VP10](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2306)
+    * [Daala](https://en.wikipedia.org/wiki/Daala)
  * Soylent
+    * https://www.soylent.com/
