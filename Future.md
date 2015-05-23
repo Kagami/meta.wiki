@@ -14,14 +14,35 @@ Things & projects worth working on.
 * Programming languages
  * ECMAScript 6, 7, 8 and beyond
  * Rust
-* Communication
- * bitchan
- * IOT
+ * Other
+* Networking
+ * Distributed messaging
+    * [bitchan project](https://github.com/bitchan)
+    * [Bitmessage](https://bitmessage.org/wiki/Main_Page)
+ * PFS messaging
+    * XMPP + OTR
+    * [Pond](https://pond.imperialviolet.org/)
+    * [TextSecure](https://github.com/WhisperSystems/TextSecure/wiki/ProtocolV2)
+    * [Axolotl](https://github.com/trevp/axolotl/wiki)
+ * IoT
+    * [pinocc.io](https://pinocc.io/)
+ * Decentralized storage
+    * [MaidSafe](http://maidsafe.net/)
+    * [Stroj](http://storj.io/)
+ * Other
+    * [CCN](https://en.wikipedia.org/wiki/Content_centric_networking), [NDN](https://en.wikipedia.org/wiki/Named_data_networking), [code](https://github.com/named-data)
+    * [Talk on CCN by Jacobson](https://www.youtube.com/watch?v=3zOLrQJ5kbU)
+    * [Talk on CCN architecture](http://named-data.net/content-centric-networking-video/)
+    * [Namecoin](https://en.wikipedia.org/wiki/Namecoin)
+    * [cjdns](https://en.wikipedia.org/wiki/Cjdns)
+    * [telehash](http://telehash.org/)
+    * [Alternative Internet links](https://github.com/redecentralize/alternative-internet), [similar russian list](https://www.pgpru.com/chernowiki/statji/anonimnostj/cpisokdecentralizovannyhservisov)
+* Cryptocurrencies
 * Other
  * Video encoding
     * [webm.py](https://github.com/Kagami/webm.py)
     * [vpxview](https://github.com/Kagami/vpxview)
     * [VP10](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2306)
     * [Daala](https://en.wikipedia.org/wiki/Daala)
- * Soylent
-    * https://www.soylent.com/
+ * Optimized food
+    * [Soylent](https://www.soylent.com/)
