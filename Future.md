@@ -23,7 +23,11 @@ Things & projects worth working on.
     * [asm.js](http://asmjs.org/)
     * [Monomorphic code](http://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html), [performance tips](http://www.html5rocks.com/en/tutorials/speed/v8/)
  * Rust
+    * [gfx_text](https://github.com/PistonDevelopers/gfx_text)
  * Other
+    * [Language choice](../Language-choice)
+    * [Deep learning framework for LuaJIT](http://torch.ch/)
+    * How to avoid reimplementing all the libs with each new programming language or even language subsystem (see Grunt, Gulp)? It wastes too many community resources.
 * Networking & communication
  * Distributed messaging
     * [bitchan project](https://github.com/bitchan)
