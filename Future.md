@@ -15,7 +15,7 @@ Things & projects worth working on.
  * ECMAScript 6, 7, 8 and beyond
  * Rust
  * Other
-* Networking
+* Networking & communication
  * Distributed messaging
     * [bitchan project](https://github.com/bitchan)
     * [Bitmessage](https://bitmessage.org/wiki/Main_Page)
@@ -24,6 +24,9 @@ Things & projects worth working on.
     * [Pond](https://pond.imperialviolet.org/)
     * [TextSecure](https://github.com/WhisperSystems/TextSecure/wiki/ProtocolV2)
     * [Axolotl](https://github.com/trevp/axolotl/wiki)
+ * Cryptocurrencies
+    * [ethereum](https://www.ethereum.org/)
+    * [Zerocoin](http://zerocoin.org/)
  * IoT
     * [pinocc.io](https://pinocc.io/)
  * Decentralized storage
@@ -37,7 +40,6 @@ Things & projects worth working on.
     * [cjdns](https://en.wikipedia.org/wiki/Cjdns)
     * [telehash](http://telehash.org/)
     * [Alternative Internet links](https://github.com/redecentralize/alternative-internet), [similar russian list](https://www.pgpru.com/chernowiki/statji/anonimnostj/cpisokdecentralizovannyhservisov)
-* Cryptocurrencies
 * Other
  * Video encoding
     * [webm.py](https://github.com/Kagami/webm.py)
@@ -45,4 +47,4 @@ Things & projects worth working on.
     * [VP10](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2306)
     * [Daala](https://en.wikipedia.org/wiki/Daala)
  * Optimized food
-    * [Soylent](https://www.soylent.com/)
+    * [Soylent](https://www.soylent.com/), [inspirating video](https://vimeo.com/94248459)
