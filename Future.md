@@ -68,7 +68,7 @@ Things & projects worth working on.
     * [pinocc.io](https://pinocc.io/)
  * Decentralized storage
     * [MaidSafe](http://maidsafe.net/)
-    * [Stroj](http://storj.io/)
+    * [Storj](http://storj.io/)
  * Other
     * [CCN](https://en.wikipedia.org/wiki/Content_centric_networking), [NDN](https://en.wikipedia.org/wiki/Named_data_networking), [code](https://github.com/named-data)
     * [Talk on CCN by Jacobson](https://www.youtube.com/watch?v=3zOLrQJ5kbU)
