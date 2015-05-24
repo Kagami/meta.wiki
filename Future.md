@@ -7,10 +7,33 @@ Things & projects worth working on.
  * [Hawkins work](https://en.wikipedia.org/wiki/Jeff_Hawkins)
 * Security
  * Program isolation via lightweight containers
+     * [Docker](https://www.docker.com/)
+     * [CoreOS](https://coreos.com/), [rkt](https://github.com/coreos/rkt)
+     * [RancherOS](http://rancher.com/)
+     * [systemd-nspawn](http://www.freedesktop.org/software/systemd/man/systemd-nspawn.html), [machinectl](http://www.freedesktop.org/software/systemd/man/machinectl.html)
+     * [LXC](https://linuxcontainers.org/), [LXD](http://www.ubuntu.com/cloud/tools/lxd)
+     * [Sandstorm](https://sandstorm.io/)
+     * [Comparision of containers vs virtualization approaches](http://www.dwheeler.com/essays/cloud-security-virtualization-containers.html)
  * Program isolation via virtualization
+     * [Qubes OS](https://www.qubes-os.org/)
+     * [Clear Linux](https://clearlinux.org/)
+     * [Whonix](https://www.whonix.org/)
+     * [Side channels](https://www.qubes-os.org/doc/DataLeaks/)
  * Air gap
+     * Raspberry Pi like hardware to store GPG/SSH keys and passwords
+     * Tor router via separate hardware
+     * [Hardware tokens](http://viccuad.me/blog/secure-yourself-part-1-airgapped-computer-and-GPG-smartcards/)
  * Anti-evil maid
+     * [TPM-based boot](http://theinvisiblethings.blogspot.com/2011/09/anti-evil-maid.html)
+     * [AEM security considerations](https://www.qubes-os.org/doc/AntiEvilMaid/)
  * Plausible deniability
+     * TrueCrypt hidden volumes
+     * Header-less LUKS encryption
+ * Other
+     * BadUSB
+     * coreboot
+     * [EFF self-defense basics](https://ssd.eff.org/)
+     * [Hardware defense](https://www.youtube.com/user/DEFCONConference/videos)
 * Programming languages
  * ECMAScript 6, 7, 8 and beyond
     * [Talk by Brendan Eich on future of JS](https://www.youtube.com/watch?v=PlmsweSNhTw)
@@ -31,7 +54,7 @@ Things & projects worth working on.
     * How to avoid reimplementing all the libs with each new programming language or even language subsystem (see Grunt, Gulp)? It wastes too many community resources.
 * Networking & communication
  * Distributed messaging
-    * [bitchan project](https://github.com/bitchan)
+    * [bitchan](https://github.com/bitchan)
     * [Bitmessage](https://bitmessage.org/wiki/Main_Page)
  * PFS messaging
     * XMPP + OTR
