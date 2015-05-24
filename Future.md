@@ -49,7 +49,7 @@ Things & projects worth working on.
     * [gfx_text](https://github.com/PistonDevelopers/gfx_text)
     * Prefer to write new tools in Rust if it fits
  * Other
-    * [Language choice](../Language-choice)
+    * [Language choice](Language-choice)
     * [Deep learning framework for LuaJIT](http://torch.ch/)
     * How to avoid reimplementing all the libs with each new programming language or even language subsystem (see Grunt, Gulp)? It wastes too many community resources.
 * Networking & communication
