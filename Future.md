@@ -34,7 +34,7 @@ Things & projects worth working on.
      * coreboot
      * [EFF self-defense basics](https://ssd.eff.org/)
      * [Hardware defense](https://www.youtube.com/user/DEFCONConference/videos)
-* Programming languages
+* Programming
  * ECMAScript 6, 7, 8 and beyond
     * [Talk by Brendan Eich on future of JS](https://www.youtube.com/watch?v=PlmsweSNhTw)
     * Promises in ES6
