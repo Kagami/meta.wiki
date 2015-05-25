@@ -3,9 +3,9 @@ Highly subjective view of how to choose programming language for the job.
 Category | Choice | Reasoning
 -------- | ------ | ---------
 System programming and tools | Rust | Rust offers both effeciency and safety, making it perfect instrument for most of system software and typical tools; it also suits well for performance-wise software: games, crypto, byte crushers, scientific computations
-Web frontend | ECMAScript 6+ | -
-Web backend 1 | ECMAScript 6+ | -
-Web backend 2 | Haskell | -
-Web backend 3 | Scala | -
-Scripting | Python, 2 & 3 compatible | -
-Other | Lua, Go, Perl | -
+Web frontend | ECMAScript 6+ | Technically speaking, there is no other good alternative in this category (only various preprocessors) but newer standarts of JavaScript have fixed almost all its quirks and now it's not that bad at all; there is even plans to add optional types to ES7; there are also tools like [Babel](https://babeljs.io/) which make it possible to use that new few features right now
+Web backend 1 | ECMAScript 6+ | Unlike at frontend, JS is not required at backend at all, it might be even poor choice because of the dynamic typing; but it offers one great feature: isomorphic code; it may not be always applicable, but in some cases it can greatly reduce development time because both frontend and backend would share a lot of common code
+Web backend 2 | Haskell | Strong static typing, functional nature and corresponding abstractions, performance, green threads out of the box (forkIO), many great web-servers like [Warp](https://hackage.haskell.org/package/warp) make Haskell a very good choice for that task
+Web backend 3 | Scala | If Haskell is not a choice for some reason (e.g. some libs are missing or devs don't feel comformtable enogh with pure FP language), Scala is next good option: strong static typing, a huge bunch of libs (everything available for JVM), speed
+Scripting | Python, 2 & 3 compatible code | Characteristics of perfect scripting language include 1) should be available on all major platforms and be preinstalled on some of them 2) good enough abstractions 3) popularity & simplicity 4) big stdlib; Python's 2->3 diversion was a sad decision but since language is still very popular and it's easy to write scripts which work in both 2 & 3 interpreters, it's still a good choice
+Other | Lua, Go, Perl | LuaJIT is blazingly fast and easy to embed so might be used as embedded language; Go is fast, has green threads out of the box and good stdlib focused on webdev so might be used as Python replacement in some cases; Perl is perfect choice for small scripts and text processing (it's also preinstalled on many platforms)
