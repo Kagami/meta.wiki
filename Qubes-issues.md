@@ -1,4 +1,4 @@
-Important issues in Qubes OS:
+Important Qubes OS issues:
 
 - [ ] [__3.0 milestone__](https://github.com/QubesOS/qubes-issues/milestones/Release%203.0)
 - [ ] [__Major issues__](https://github.com/QubesOS/qubes-issues/issues?utf8=✓&q=is%3Aopen+label%3Abug+-label%3A%22P%3A+trivial%22+-label%3A%22P%3A+minor%22)
