@@ -55,7 +55,7 @@ Things & projects worth working on.
 * Networking & communication
  * Distributed messaging
     * [bitchan](https://github.com/bitchan)
-    * [Bitmessage](https://bitmessage.org/wiki/Main_Page), [protocol proposals](Bitmessage improvements)
+    * [Bitmessage](https://bitmessage.org/wiki/Main_Page), [protocol improvements](https://github.com/bitchan/meta/wiki/Bitmessage-improvements)
     * [Freenet](https://en.wikipedia.org/wiki/Freenet)
  * PFS messaging
     * XMPP + OTR
