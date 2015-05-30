@@ -3,7 +3,7 @@ Things & projects worth working on.
 * General
  * [Transcendent Man](https://en.wikipedia.org/wiki/Transcendent_Man) movie starring Kurzweil for an inspiration
  * [Other Kurzweil books and movies](https://en.wikipedia.org/wiki/Ray_Kurzweil)
- * [Blue Brain Project](https://en.wikipedia.org/wiki/Blue_Brain_Project)
+ * [Blue Brain Project](https://en.wikipedia.org/wiki/Blue_Brain_Project), [Human Brain Project](https://www.humanbrainproject.eu/)
  * [Hawkins work](https://en.wikipedia.org/wiki/Jeff_Hawkins)
 * Security
  * Program isolation via lightweight containers
