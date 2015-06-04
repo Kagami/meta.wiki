@@ -5,6 +5,7 @@ Things & projects worth working on.
  * [Other Kurzweil books and movies](https://en.wikipedia.org/wiki/Ray_Kurzweil)
  * [Blue Brain Project](https://en.wikipedia.org/wiki/Blue_Brain_Project), [Human Brain Project](https://www.humanbrainproject.eu/)
  * [Hawkins work](https://en.wikipedia.org/wiki/Jeff_Hawkins)
+ * [The Humane Representation of Thought](https://vimeo.com/115154289)
 * Security
  * Program isolation via lightweight containers
      * [Docker](https://www.docker.com/)
